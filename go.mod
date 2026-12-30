@@ -1,6 +1,6 @@
 module github.com/lov3g00d/helm-bumpcheck
 
-go 1.26.7
+go 1.26.12
 
 require (
 	github.com/spf13/cobra v1.10.2
